@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goa Trip · Apr 19–24 · The Four of Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{--tc:#c4684a;--tcl:#e8937a;--sea:#3a7d8c;--seal:#6ab4c2;--mg:#e8a44a}
+[data-theme="dark"]{--bg:#141210;--sf:#1c1a17;--sf2:#252320;--bd:#2e2a24;--bd2:#3d3930;--tx:#f0e8dc;--tx2:#a89e90;--tx3:#6a6358;--nb:rgba(20,18,16,.94);--hbg:#141210;--dc:#2a2720;--tdb:#141210;--nb2:#1a1714;--ab:#1e1c18;--abd:#2a2720;--an:#f0e8dc;--as:#6a6358;--rb:#0e0c0a;--rcb:#1c1a17;--rcd:#2a2720;--rwb:#171410;--fb:#0e0c0a;--tcaf:rgba(196,104,74,.13);--tcatx:#e8937a;--tact:rgba(58,125,140,.13);--tacttx:#6ab4c2;--tbc:rgba(200,150,30,.1);--tbctx:#c49030;--tsc:rgba(255,255,255,.05);--tsctx:#a89e90;--tmk:rgba(74,122,53,.12);--tmktx:#6ea050}
+[data-theme="light"]{--bg:#faf7f2;--sf:#f3ede4;--sf2:#ece4d8;--bd:#ddd5c8;--bd2:#c8bfb0;--tx:#1c1a17;--tx2:#4a4540;--tx3:#8a8078;--nb:rgba(250,247,242,.95);--hbg:#1c1a17;--dc:#ddd5c8;--tdb:#faf7f2;--nb2:#fdf6e8;--ab:#f0ebe2;--abd:#ddd5c8;--an:#1c1a17;--as:#8a8078;--rb:#1c1a17;--rcb:#252320;--rcd:#333028;--rwb:#171410;--fb:#1c1a17;--tcaf:rgba(196,104,74,.1);--tcatx:#a84e34;--tact:rgba(58,125,140,.1);--tacttx:#266878;--tbc:rgba(180,130,30,.1);--tbctx:#7a5c10;--tsc:rgba(0,0,0,.05);--tsctx:#6a6060;--tmk:rgba(74,122,53,.1);--tmktx:#3a6028}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'DM Sans',sans-serif;font-weight:300;font-size:15px;line-height:1.65;overflow-x:hidden;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+
+/* TOGGLE */
+.tt{position:fixed;top:14px;right:14px;z-index:999;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd2);background:var(--sf2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:17px;transition:transform .2s;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.tt:hover{transform:scale(1.1)}
+.is{display:none}.im{display:block}
+[data-theme="light"] .is{display:block}[data-theme="light"] .im{display:none}
+
+/* HERO */
+.hero{position:relative;background:var(--hbg);min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,6vw,64px);padding-bottom:clamp(52px,9vw,88px);overflow:hidden}
+.hbg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 60% at 70% 28%,rgba(58,125,140,.32) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 14% 76%,rgba(196,104,74,.28) 0%,transparent 55%),radial-gradient(ellipse 55% 45% at 86% 82%,rgba(232,164,74,.13) 0%,transparent 50%)}
+.hgr{position:absolute;inset:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:220px}
+.hdots{position:absolute;top:clamp(18px,3vw,44px);right:clamp(18px,3vw,44px);display:grid;grid-template-columns:repeat(6,7px);gap:7px;opacity:.11;pointer-events:none}
+.hdots span{width:7px;height:7px;border-radius:50%;background:#f5efe6;display:block}
+.hey{font-size:10px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--seal);margin-bottom:14px;position:relative}
+.ht{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,12vw,112px);font-weight:300;line-height:.88;color:#f5efe6;position:relative;letter-spacing:-.025em}
+.ht em{font-style:italic;color:var(--tcl)}
+.hbot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:22px;margin-top:clamp(26px,5vw,50px);position:relative}
+.hmeta{display:flex;flex-wrap:wrap;gap:clamp(14px,4vw,34px)}
+.mi{display:flex;flex-direction:column;gap:4px}
+.ml{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a6358}
+.mv{font-family:'Cormorant Garamond',serif;font-size:16px;color:#f5efe6;font-weight:400}
+.hcrew{text-align:right}
+.cl{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a6358;margin-bottom:5px}
+.cn{font-family:'Cormorant Garamond',serif;font-size:clamp(14px,3vw,20px);color:#f5efe6;line-height:1.5;font-style:italic}
+.sh{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;color:#5a5348;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.sl{width:1px;height:34px;background:linear-gradient(to bottom,transparent,#5a5348);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.7}}
+
+/* NAV */
+.dn{position:sticky;top:0;z-index:100;background:var(--nb);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--dc);padding:0 clamp(10px,4vw,48px);display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dn::-webkit-scrollbar{display:none}
+.nb{flex-shrink:0;padding:clamp(11px,2vw,15px) clamp(10px,2.5vw,22px);background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--tx3);border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .2s;white-space:nowrap}
+.nb:hover{color:var(--tx)}
+.nb.active{color:var(--tc);border-bottom-color:var(--tc)}
+
+/* CONTENT */
+.ct{max-width:860px;margin:0 auto;padding:clamp(32px,7vw,76px) clamp(14px,5vw,48px)}
+.dp{display:none;animation:fu .35s ease}
+.dp.active{display:block}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* Day header */
+.dh{display:flex;align-items:flex-start;gap:clamp(8px,3vw,22px);margin-bottom:clamp(32px,7vw,60px);flex-wrap:wrap}
+.dn2{font-family:'Cormorant Garamond',serif;font-size:clamp(64px,14vw,116px);font-weight:300;line-height:1;color:var(--dc);letter-spacing:-.04em;user-select:none;flex-shrink:0}
+.di{flex:1;min-width:170px;padding-top:8px}
+.dd{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--tc);margin-bottom:7px}
+.dt{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,5vw,40px);font-weight:400;line-height:1.1;color:var(--tx)}
+.ds{font-size:13px;color:var(--tx3);margin-top:5px;line-height:1.5}
+
+/* TIMELINE */
+.tl{position:relative;padding-left:clamp(16px,4vw,30px)}
+.tl::before{content:'';position:absolute;left:0;top:6px;bottom:6px;width:1px;background:var(--dc)}
+.bl{position:relative;margin-bottom:clamp(26px,5vw,46px)}
+.bl::before{content:'';position:absolute;left:calc(-1 * clamp(20px,4vw,34px));top:6px;width:8px;height:8px;border-radius:50%;background:var(--tdb);border:2px solid var(--dc);transition:border-color .2s,background .2s}
+.bl:hover::before{border-color:var(--tc);background:var(--tc)}
+.bt{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);margin-bottom:5px}
+.btt{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,3.5vw,23px);font-weight:600;color:var(--tx);margin-bottom:6px;display:inline-flex;align-items:center;gap:6px}
+.btt a{display:inline-flex;align-items:center;gap:5px;color:inherit;transition:opacity .2s}
+.btt a:hover{opacity:.72}
+.arr{font-size:13px;opacity:.45;font-style:normal;font-family:'DM Sans',sans-serif;font-weight:300}
+.tag{display:inline-block;font-size:9px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.tc2{background:var(--tcaf);color:var(--tcatx)}
+.ta{background:var(--tact);color:var(--tacttx)}
+.tb{background:var(--tbc);color:var(--tbctx)}
+.ts{background:var(--tsc);color:var(--tsctx)}
+.tm{background:var(--tmk);color:var(--tmktx)}
+.bd{font-size:13.5px;color:var(--tx2);line-height:1.72;max-width:555px}
+.bm{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px}
+.bloc{font-size:12px;color:var(--tx3)}
+.mb{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:500;color:var(--seal);background:var(--tact);padding:4px 10px;border-radius:20px;transition:opacity .2s;white-space:nowrap}
+.mb:hover{opacity:.7}
+.bn{display:flex;align-items:flex-start;gap:8px;margin-top:12px;padding:11px 13px;background:var(--nb2);border-radius:8px;border-left:3px solid var(--mg);font-size:12px;color:var(--tx2);max-width:530px;line-height:1.55}
+.ni{font-size:13px;flex-shrink:0;margin-top:1px}
+
+/* ALTERNATES */
+.aw{margin-top:14px;max-width:555px}
+.al{font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);margin-bottom:8px;display:flex;align-items:center;gap:7px}
+.al::after{content:'';flex:1;height:1px;background:var(--dc)}
+.acs{display:flex;flex-direction:column;gap:7px}
+.ac{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 13px;background:var(--ab);border:1px solid var(--abd);border-radius:10px;transition:border-color .2s;flex-wrap:wrap}
+.ac:hover{border-color:var(--bd2)}
+.acl{flex:1;min-width:120px}
+.acn{font-size:13px;font-weight:500;color:var(--an)}
+.acs2{font-size:11px;color:var(--as);margin-top:1px}
+.acr{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.acrt{font-size:11px;color:var(--mg);white-space:nowrap}
+.acm{font-size:11px;font-weight:500;color:var(--seal);background:var(--tact);padding:4px 10px;border-radius:20px;transition:opacity .2s;white-space:nowrap}
+.acm:hover{opacity:.7}
+
+/* QUICK REF */
+.rs{background:var(--rb);padding:clamp(40px,8vw,76px) clamp(14px,5vw,48px)}
+.ri{max-width:860px;margin:0 auto}
+.re{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:#5a5348;margin-bottom:18px}
+.rtit{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,5vw,34px);font-weight:300;color:#f5efe6;margin-bottom:26px;font-style:italic}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:11px}
+.rc{background:var(--rcb);border:1px solid var(--rcd);border-radius:12px;padding:14px 15px;transition:border-color .2s,transform .2s;display:block}
+.rc:hover{border-color:#4a4540;transform:translateY(-2px)}
+.rn{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;color:#f5efe6;margin-bottom:2px}
+.ra{font-size:11px;color:#5a5348;margin-bottom:2px}
+.rtime{font-size:11px;color:var(--seal);margin-bottom:2px}
+.rrat{font-size:11px;color:var(--mg)}
+.rday{font-size:10px;color:#3a3730;margin-top:5px}
+.rw{margin-top:17px;padding:12px 15px;background:var(--rwb);border-radius:8px;border-left:3px solid var(--mg);font-size:12px;color:#5a5348;max-width:500px;line-height:1.5}
+.rw strong{color:#9a9188}
+
+footer{background:var(--fb);text-align:center;padding:clamp(30px,6vw,52px) 24px;font-size:12px;color:#3a3730;letter-spacing:.1em}
+footer strong{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(19px,4vw,28px);font-weight:300;color:#f5efe6;font-style:italic;margin-bottom:9px}
+
+@media(max-width:480px){
+  .hcrew{text-align:left}
+  .hbot{flex-direction:column;align-items:flex-start}
+  .rg{grid-template-columns:1fr 1fr}
+  .ac{flex-direction:column;align-items:flex-start}
+  .acr{align-self:flex-end}
+}
+</style>
+</head>
+<body>
+
+<button class="tt" onclick="toggleTheme()" aria-label="Toggle theme">
+  <span class="im">🌙</span><span class="is">☀️</span>
+</button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hbg"></div><div class="hgr"></div>
+  <div class="hdots"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="hey">North Goa · April 2025</div>
+  <h1 class="ht">Sun,<br><em>sand &</em><br>four of us.</h1>
+  <div class="hbot">
+    <div class="hmeta">
+      <div class="mi"><span class="ml">Dates</span><span class="mv">Apr 19 – 24</span></div>
+      <div class="mi"><span class="ml">Stay</span><span class="mv">Mandrem</span></div>
+      <div class="mi"><span class="ml">Nights</span><span class="mv">5 nights</span></div>
+    </div>
+    <div class="hcrew"><div class="cl">The Crew</div><div class="cn">Vishwajeet, Kimaya,<br>Aditi & Tejashree</div></div>
+  </div>
+  <div class="sh"><div class="sl"></div>scroll</div>
+</section>
+
+<!-- NAV -->
+<nav class="dn">
+  <button class="nb active" onclick="showDay('d19',this)">Apr 19 · Arrival</button>
+  <button class="nb" onclick="showDay('d20',this)">Apr 20 · Vagator</button>
+  <button class="nb" onclick="showDay('d21',this)">Apr 21 · North</button>
+  <button class="nb" onclick="showDay('d22',this)">Apr 22 · Make & Wade</button>
+  <button class="nb" onclick="showDay('d23',this)">Apr 23 · Assagao</button>
+  <button class="nb" onclick="showDay('d24',this)">Apr 24 · Wind Down</button>
+</nav>
+
+<main class="ct">
+
+<!-- ═══ DAY 19 ═══ -->
+<div class="dp active" id="d19">
+  <div class="dh">
+    <div class="dn2">19</div>
+    <div class="di">
+      <div class="dd">Saturday, April 19 · Arrival Day</div>
+      <h2 class="dt">First breath<br>of Goa air.</h2>
+      <p class="ds">Check in · Settle · First sunset · Dinner at Vagator</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">Arrival</div>
+      <div class="btt">Check In at Mandrem</div>
+      <span class="tag ts">Stay</span>
+      <p class="bd">Head straight to your stay in Mandrem. Drop bags, freshen up, and take a deep breath — you're in Goa. Mandrem is one of the quieter, more beautiful stretches in North Goa. Good base for the whole trip.</p>
+      <div class="bm"><a class="mb" href="https://maps.app.goo.gl/8TRaqvbjUJRd8gxRA" target="_blank">📍 Your Stay ↗</a></div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">Evening</div>
+      <div class="btt">Explore Vagator & Chapora Fort</div>
+      <span class="tag tb">Explore</span>
+      <p class="bd">Drive 20 min south to Vagator — the Dil Chahta Hai fort. Chapora Fort gives a sweeping panoramic view of the entire North Goa coastline and the Arabian Sea. It's a short hike, totally worth it. Catch golden hour from the ruins.</p>
+      <div class="bm">
+        <a class="mb" href="https://maps.google.com/?q=Chapora+Fort+Vagator+Goa&cid=ChIJ56FVYsbpvzsRB6GFWwDiCzc" target="_blank">📍 Chapora Fort ↗</a>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJww0daCnpvzsR09UMQ9s7oFk" target="_blank">📍 Vagator Beach Sunset ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🏰</span>Go 30 mins before sunset for the best light. Watch for slippery rocks near the cliff edges. Parking is ₹50. Grab water before climbing — no shops inside.</div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">Dinner · 7:30 – 10 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJn2XsbvnpvzsRmLK-wQpPOxA" target="_blank">Pisco By the Beach <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">One of the most celebrated spots in North Goa — cliffside perch over Anjuna, over-water hammocks, Peruvian-Goan fusion, incredible sundowners. The Tres Leches is legendary. Perfect way to kick off the trip with energy.</p>
+      <div class="bm">
+        <span class="bloc">📍 Flea Market Rd, Anjuna · 12:30 PM–12 AM · ⭐ 4.7</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJn2XsbvnpvzsRmLK-wQpPOxA" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🍹</span>Book a table in advance — gets packed every evening. Try: River Prawns Pil Pil, Tres Leches, craft cocktails. Cover charge may apply.</div>
+      <div class="aw">
+        <div class="al">Alternate dinner nearby</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Slow Tide</div><div class="acs2">Anjuna · Coastal-Sri Lankan fusion, beachview · 12–11:30 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.5</span><a class="acm" href="https://maps.google.com/?cid=ChIJITC6wvDpvzsRDKe9TDvaUVA" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">The Sanctuary Bar & Kitchen</div><div class="acs2">Vagator · Mutton ghee roast, pomfret, great bar · 7 PM–12 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.6</span><a class="acm" href="https://maps.google.com/?cid=ChIJfUDFEADrvzsRxsr0fjk93mw" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ DAY 20 ═══ -->
+<div class="dp" id="d20">
+  <div class="dh">
+    <div class="dn2">20</div>
+    <div class="di">
+      <div class="dd">Sunday, April 20 · Day 2</div>
+      <h2 class="dt">Vagator mornings<br>& Little Beach.</h2>
+      <p class="ds">Slow breakfast · Beach day · Anjuna evening</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">9:00 – 11:00 AM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJnbHEycfrvzsR0tqz18--vfQ" target="_blank">Breakfast at Cafe Adisha <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">A 5.0 ⭐ tiny home-style café near Vagator run by a lovely couple. Aloo paratha, paneer paratha, masala chai, veg thali — all incredibly fresh and cooked in an open kitchen. One of those places that feels like someone's home.</p>
+      <div class="bm">
+        <span class="bloc">📍 Dehul Vaddo, Vagator · 9 AM–9 PM · ⭐ 5.0</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJnbHEycfrvzsR0tqz18--vfQ" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🫓</span>Try: Aloo paratha, paneer paratha, masala chai. Cash only, tiny place — go early.</div>
+      <div class="aw">
+        <div class="al">Nearby breakfast alternatives</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">PAZ Goa Cafe</div><div class="acs2">Vagator · Smoothie bowls, cold brew, garden vibe · 9 AM–8:30 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.5</span><a class="acm" href="https://maps.google.com/?cid=ChIJKa8nBmHpvzsR0NyGk8EbPoA" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">Garden Villa Coffee Hub</div><div class="acs2">Vagator · Specialty coffee, omelettes, crepes · 8:30 AM–7 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJF9GNcVnpvzsRLHdtL6MrWMs" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">11:30 AM – 3:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJc5u2ZnfpvzsRlcPuyACy-JI" target="_blank">Little Vagator (Ozran) Beach <em class="arr">↗</em></a></div>
+      <span class="tag tb">Beach</span>
+      <p class="bd">One of North Goa's most beautiful hidden beaches — red cliffs, calm water, golden sand, fewer crowds. You have to climb down stairs to reach it which keeps it quieter. Perfect for swimming, sitting on rocks, and doing absolutely nothing.</p>
+      <div class="bm">
+        <span class="bloc">📍 Little Vagator / Ozran, Vagator</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJc5u2ZnfpvzsRlcPuyACy-JI" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🏖️</span>Entrance via stairs — easy to miss. Look near Bo Tai restaurant. Carry water and snacks. Small shacks on beach for drinks.</div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">4:00 – 6:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJVVVVVYbpvzsR4jXMTlDlgpA" target="_blank">Artjuna Cafe, Anjuna <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">Part café, part art space, part boutique — all very Goa. Bourekas, baked goods, jamun smoothies, a bookshelf, shared tables, live music some evenings. Unhurried vibe that's hard to leave.</p>
+      <div class="bm">
+        <span class="bloc">📍 Market Rd, Anjuna · 7:30 AM–10:30 PM · ⭐ 4.2</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJVVVVVYbpvzsR4jXMTlDlgpA" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">📚</span>Try: Spinach Boureka, Mushroom Boureka, Falafel Burger, Chocolate Fondant, Double Iced Coffee.</div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">7:30 – 10:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJJ5BdcwLrvzsRazDkEctRli4" target="_blank">Dinner at Elephant & Co. <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">One of Anjuna's most acclaimed restaurants — paddy field view, immaculate small plates, South-East Asian-inspired flavours. The Miso Basque Cheesecake is talked about everywhere. Small plates so order generously.</p>
+      <div class="bm">
+        <span class="bloc">📍 Grande Peddem, Anjuna · 12:30 PM–12:30 AM · ⭐ 4.7</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJJ5BdcwLrvzsRazDkEctRli4" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🍽️</span>Try: Pan-Seared Chonak, Miso Basque Cheesecake, Avocado Toastada, Dumplings. Order 3 dishes per 2 people — portions are small.</div>
+      <div class="aw">
+        <div class="al">Alternate dinner · Anjuna area</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Vida Bela</div><div class="acs2">Vagator · Prawns, chicken burger, live music nights · 1:30 PM–12 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJUQqSjLfpvzsREUHeJ_f4LaM" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ DAY 21 ═══ -->
+<div class="dp" id="d21">
+  <div class="dh">
+    <div class="dn2">21</div>
+    <div class="di">
+      <div class="dd">Monday, April 21 · Day 3</div>
+      <h2 class="dt">Morjim breakfast<br>& Arambol market.</h2>
+      <p class="ds">Morjim → Arambol → Assagao</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">8:30 – 10:30 AM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJNcOZDlfpvzsR6EaZ9jnLcCs" target="_blank">Breakfast at Cafe Osa <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">4.7 ⭐ café in Morjim. Large portions, everything fresh, rustic and warm. People return every single day of their stay — that kind of place. Best avocado toast and tiramisu in the area.</p>
+      <div class="bm">
+        <span class="bloc">📍 Malekarwada, Morjim · 8 AM–11 PM · ⭐ 4.7</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJNcOZDlfpvzsR6EaZ9jnLcCs" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">☕</span>Try: Avocado toast, tiramisu, pancakes, coffees. Food takes time — sit, relax, no rush.</div>
+      <div class="aw">
+        <div class="al">Nearby alternatives · Morjim</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">The Bodhi Tree Cafe</div><div class="acs2">Morjim · Tibetan vibes, momos, seafood · 9:30 AM–12 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJi1ZZ7fDpvzsRKEqEoMa9q7E" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">Caffe Inaara</div><div class="acs2">Ashwem · Multi-cuisine, pool table, open late · 8 AM–4 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJtxi-fvHvvzsRZ4UspTsmkiU" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">11:00 AM – 1:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJq8fpB1DuvzsRNXfHMtBuq_4" target="_blank">Arambol Market <em class="arr">↗</em></a></div>
+      <span class="tag tm">Market</span>
+      <p class="bd">~15 min drive up. Boho trinkets, jewellery, local finds around an old mango tree at the crossroads. Delightfully chaotic. Arambol beach is right there for a quick dip — rawer, more hippie energy than anywhere south of here.</p>
+      <div class="bm">
+        <span class="bloc">📍 Arambol · Mon–Sat 10 AM–7 PM</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJq8fpB1DuvzsRNXfHMtBuq_4" target="_blank">Google Maps ↗</a>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">1:00 – 3:30 PM</div>
+      <div class="btt">Lunch + Beach Time</div>
+      <span class="tag tb">Chill</span>
+      <p class="bd">Grab lunch anywhere in Arambol or head back toward Mandrem/Ashwem beach. Then rest, float, nap — Goa afternoons are best spent horizontal.</p>
+    </div>
+
+    <div class="bl">
+      <div class="bt">4:30 – 6:30 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJ83w7D1frvzsRPixvtHaAVxo" target="_blank">Bloom & Brew, Assagao <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">4.7 ⭐ hidden gem in Assagao with craft cocktails, a pool table, and a rustic space that swallows you whole. Hummus is addictive. Shrimp tacos a must. Plan to be there longer than you intended.</p>
+      <div class="bm">
+        <span class="bloc">📍 Bouta Waddo, Assagao · 9 AM–9 PM · ⭐ 4.7</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJ83w7D1frvzsRPixvtHaAVxo" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🎱</span>Pool table + craft cocktails = plan for extra time here. Try: Hummus, Shrimp Tacos, Burgers.</div>
+      <div class="aw">
+        <div class="al">Also in Assagao</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Colina Cafe & Bar</div><div class="acs2">Assagao · Clifftop sea view, pool, cocktails · 9 AM–9 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.7</span><a class="acm" href="https://maps.google.com/?cid=ChIJz0NDQlLrvzsRKGsq9rABFOc" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">8:00 – 10:30 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJG0rHi4frvzsRJA7jueuKVPU" target="_blank">Dinner at Bawri <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">Waterfront Indian restaurant in Assagao with fish ponds, breezy evenings, and modern Indian food. Right near Bloom & Brew so the evening flows perfectly. The atmosphere is genuinely stunning.</p>
+      <div class="bm">
+        <span class="bloc">📍 Saunta Vaddo, Assagao · Dinner 7–11:30 PM · ⭐ 4.3</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJG0rHi4frvzsRJA7jueuKVPU" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🍛</span>Try: Gunpowder Paneer Dosa, Lotus Stem Gilawat, Paneer Khurchan with Cheese Chilly Garlic Naan, Coastal Smokey Margarita.</div>
+      <div class="aw">
+        <div class="al">Alternate dinner · Assagao</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">The Assa House</div><div class="acs2">Assagao · Fine dining, jazz on Thursdays · 7–11:30 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.5</span><a class="acm" href="https://maps.google.com/?cid=ChIJ8QIMVt3rvzsRIQ3zpAmCNPI" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">Nama Waterfront</div><div class="acs2">Siolim · River view, tandoor, cocktails · 1 PM–1 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.6</span><a class="acm" href="https://maps.google.com/?cid=ChIJUUTr_trrvzsRL2z4B_kYxH4" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ DAY 22 ═══ -->
+<div class="dp" id="d22">
+  <div class="dh">
+    <div class="dn2">22</div>
+    <div class="di">
+      <div class="dd">Tuesday, April 22 · Day 4</div>
+      <h2 class="dt">Make clay,<br>paddle rivers.</h2>
+      <p class="ds">Pottery in the morning · Kayaking through mangroves · Burger dinner</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">9:00 – 10:30 AM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJM-ozttPrvzsRX3ftgtr3S-8" target="_blank">Breakfast at Neighbors <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">Charming garden café in Assagao with great eggs, banh mi, and the most mentioned coconut cold coffee. Plant-filled, quiet, good for a slow morning before a full-on activity day.</p>
+      <div class="bm">
+        <span class="bloc">📍 Mazal Waddo, Assagao · 9 AM–8 PM · ⭐ 4.4</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJM-ozttPrvzsRX3ftgtr3S-8" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🥚</span>Try: Eggs Benedict, Banh Mi, Coconut Cold Coffee, labneh salad. Go early — it fills up.</div>
+      <div class="aw">
+        <div class="al">Breakfast alternative</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Bloom & Brew</div><div class="acs2">Assagao · Excellent breakfast too · 9 AM–9 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.7</span><a class="acm" href="https://maps.google.com/?cid=ChIJ83w7D1frvzsRPixvtHaAVxo" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">10:30 AM – 1:00 PM</div>
+      <div class="btt"><a href="https://share.google/UnOPeqgiaeO9QsThg" target="_blank">Pottery · Dharamkot Studio <em class="arr">↗</em></a></div>
+      <span class="tag ta">Activity</span>
+      <p class="bd">A 5.0 ⭐ pottery studio in Mandrem surrounded by greenery. Wheel throwing, hand building, or both. Instructors are patient, warm, and genuinely excellent teachers. Pre-book all 4 spots — it fills up completely.</p>
+      <div class="bm">
+        <span class="bloc">📍 Ashvewada, Mandrem · 10:30 AM–6:30 PM · ⭐ 5.0 · Closed Thu</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJDUYeltXvvzsRNHAlXjHz79A" target="_blank">Google Maps ↗</a>
+        <a class="mb" href="https://share.google/UnOPeqgiaeO9QsThg" target="_blank">Book Here ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🏺</span>Pre-book all 4 together! Pieces need firing — they can ship or you collect later. Not open Thursdays.</div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">1:30 – 3:00 PM</div>
+      <div class="btt">Lunch Break</div>
+      <span class="tag tb">Chill</span>
+      <p class="bd">Grab a quick lunch near Mandrem or at your stay. Rest your arms — pottery is surprisingly tiring. Recharge before the afternoon on the water.</p>
+    </div>
+
+    <div class="bl">
+      <div class="bt">3:30 – 6:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJ3XJetyXtvzsRbUo6kpvtG3I" target="_blank">Kayaking · Local Goa Kayaking <em class="arr">↗</em></a></div>
+      <span class="tag ta">Activity</span>
+      <p class="bd">4.9 ⭐ guided mangrove tour — spooky green channels, optional cliff jump, complimentary speedboat ride, and guides who photograph everything. One of the best experiences in North Goa, full stop.</p>
+      <div class="bm">
+        <span class="bloc">📍 Near Colvale · Open 24/7 · ⭐ 4.9 · ~₹1,500/person</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJ3XJetyXtvzsRbUo6kpvtG3I" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🚣</span>Book "Green Escape" or "Full Adventure" for all 4. Carry a change of clothes. Life jackets and dry bags for phones provided.</div>
+      <div class="aw">
+        <div class="al">Alternate kayaking option (closer)</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Mangrove Magic Kayaking</div><div class="acs2">Siolim · Backwaters + sunset kayaking · 7 AM–6:30 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 5.0</span><a class="acm" href="https://maps.google.com/?cid=ChIJW2jmTyfrvzsRA5KT_hKpFyw" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">7:30 – 10:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJ_d4ecoHpvzsRjZf7399_wYk" target="_blank">Dinner at Burger Factory <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">Post-kayaking hunger calls for Anjuna's most beloved burger spot. Warm-lit, cozy, incredible beef & chicken burgers, truffle oil feta option, and zucchini fries people re-order. Closed Wednesdays — Tuesday works perfectly.</p>
+      <div class="bm">
+        <span class="bloc">📍 Gumal Vaddo, Anjuna · 12:30–10:30 PM · Closed Wed · ⭐ 4.3</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJ_d4ecoHpvzsRjZf7399_wYk" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🍔</span>Try: Double Cheddar Burger, Truffle Oil Burger, Zucchini Fries, shakes. Arrive by 7:30 — fills fast.</div>
+      <div class="aw">
+        <div class="al">Alternate dinner · Anjuna</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Baba Au Rhum</div><div class="acs2">Anjuna · Bakery, pizza, shakshuka · 9 AM–11 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.4</span><a class="acm" href="https://maps.google.com/?cid=ChIJre0TBeXBvzsRCFIKrqYq3oY" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ DAY 23 ═══ -->
+<div class="dp" id="d23">
+  <div class="dh">
+    <div class="dn2">23</div>
+    <div class="di">
+      <div class="dd">Wednesday, April 23 · Day 5</div>
+      <h2 class="dt">Assagao all day<br>& Mandrem sunset.</h2>
+      <p class="ds">Cafe Osa breakfast · Neighbors · Ashwem beach · Prana dinner</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">8:30 – 10:30 AM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJNcOZDlfpvzsR6EaZ9jnLcCs" target="_blank">Breakfast at Cafe Osa <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">If you only went once, go again. If you went on Day 21 and loved it, no guilt going back — that's just what people do. Alternatively, hit Caffe Inaara next door on Ashwem Beach road.</p>
+      <div class="bm">
+        <span class="bloc">📍 Malekarwada, Morjim · 8 AM–11 PM · ⭐ 4.7</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJNcOZDlfpvzsR6EaZ9jnLcCs" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="aw">
+        <div class="al">Alternative if you had Cafe Osa already</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Lucky Star Beach Shack</div><div class="acs2">Morjim–Ashwem · Fresh seafood, beach shack · 7 AM–11 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.7</span><a class="acm" href="https://maps.google.com/?cid=ChIJq4pnZsnuvzsR_GqLfmDTHNQ" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">Caffe Inaara</div><div class="acs2">Ashwem · Multi-cuisine, pool table · 8 AM–4 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJtxi-fvHvvzsRZ4UspTsmkiU" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">11:00 AM – 1:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJM-ozttPrvzsRX3ftgtr3S-8" target="_blank">Neighbors Cafe <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">If you haven't been to Neighbors yet, today's the perfect chance — it's great for a late morning coffee or brunch. Garden seating, coconut cold coffee, good food, no noise.</p>
+      <div class="bm">
+        <span class="bloc">📍 Mazal Waddo, Assagao · 9 AM–8 PM · ⭐ 4.4</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJM-ozttPrvzsRX3ftgtr3S-8" target="_blank">Google Maps ↗</a>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">2:00 – 5:30 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJy5yLM6vvvzsRGKaSdPHw4og" target="_blank">Ashwem Beach afternoon <em class="arr">↗</em></a></div>
+      <span class="tag tb">Beach</span>
+      <p class="bd">Ashwem is quieter than Anjuna, less crowded than Calangute, with long stretches of sand and calm water. Perfect for a long lazy afternoon with beach shacks within easy reach for cold drinks and food.</p>
+      <div class="bm">
+        <span class="bloc">📍 Ashwem Beach, Mandrem area</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJy5yLM6vvvzsRGKaSdPHw4og" target="_blank">Breakers Shack ↗</a>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJq4pnZsnuvzsR_GqLfmDTHNQ" target="_blank">Lucky Star Shack ↗</a>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">6:00 – 7:30 PM</div>
+      <div class="btt">Mandrem Sunset</div>
+      <span class="tag tb">Sunset</span>
+      <p class="bd">Head back to Mandrem beach for the most peaceful sunset of the trip. No crowds, just waves and light. Get there by 6 PM for the full golden hour — this one's for the memory bank.</p>
+      <div class="bn"><span class="ni">🌅</span>Grab drinks from Prana or any shack and just sit by the water. No agenda.</div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">8:00 – 10:30 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJxz5UjzLvvzsRa1Ff3yCbzvw" target="_blank">Dinner at Prana Mandrem <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">Since you're in Mandrem, end the evening at Prana — beachfront, multiple zones, great seafood, cocktails, and the best laksa people keep raving about. The kind of dinner that becomes a long, beautiful evening.</p>
+      <div class="bm">
+        <span class="bloc">📍 Junnas Vaddo, Mandrem · 8 AM–10:30 PM · ⭐ 4.3</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJxz5UjzLvvzsRa1Ff3yCbzvw" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🍹</span>Try: Laksa, prawn dishes, beef tacos. Book or arrive by 8 PM — evenings fill up fast.</div>
+      <div class="aw">
+        <div class="al">Alternate dinner nearby</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Chique Shanti Cafe</div><div class="acs2">Mandrem · Beachfront resort café · 8:30 AM–10:30 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJpWi8dWjvvzsRtmViyZ_ukD0" target="_blank">Maps ↗</a></div>
+          </div>
+          <div class="ac">
+            <div class="acl"><div class="acn">Lush Garden Cafe</div><div class="acs2">Mandrem · Organic, rum fermented coffee, garden · 9 AM–10 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.9</span><a class="acm" href="https://maps.google.com/?cid=ChIJA4wPKwDvvzsR7KUwvy48pnU" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ DAY 24 ═══ -->
+<div class="dp" id="d24">
+  <div class="dh">
+    <div class="dn2">24</div>
+    <div class="di">
+      <div class="dd">Thursday, April 24 · Last Day</div>
+      <h2 class="dt">Last café, last<br>Goa afternoon.</h2>
+      <p class="ds">Slow morning · Hosa lunch · Last sunset · Early departure</p>
+    </div>
+  </div>
+  <div class="tl">
+
+    <div class="bl">
+      <div class="bt">8:30 – 10:00 AM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJxXM5hWTpvzsR7WWbQW0hhqg" target="_blank">Breakfast at Nest Cafe 1966 <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">A 5.0 ⭐ rooftop café near Vagator built by an artist — floor seating, photogenic every corner, incredibly calming vibe. Great chai, good food, and paint workshops some evenings. A hidden gem most people miss.</p>
+      <div class="bm">
+        <span class="bloc">📍 Near Chapora, Vagator · 9 AM–1 AM · ⭐ 5.0</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJxXM5hWTpvzsR7WWbQW0hhqg" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🎨</span>Try: Masala chai, whatever the host recommends. Slow down — this is your last Goa morning.</div>
+      <div class="aw">
+        <div class="al">Alternate last morning café</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Garden Villa Coffee Hub</div><div class="acs2">Vagator · Specialty coffee, fresh breakfast · 8:30 AM–7 PM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.8</span><a class="acm" href="https://maps.google.com/?cid=ChIJF9GNcVnpvzsRLHdtL6MrWMs" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">10:30 AM – 12:00 PM</div>
+      <div class="btt">Last beach — Vagator or Mandrem</div>
+      <span class="tag tb">Beach</span>
+      <p class="bd">Pick one final beach. Vagator for the cliff drama, Mandrem for the peace and quiet. One last dip, one last hour of just existing by the Arabian Sea.</p>
+      <div class="bm">
+        <a class="mb" href="https://maps.google.com/?cid=ChIJww0daCnpvzsR09UMQ9s7oFk" target="_blank">Vagator Beach ↗</a>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">1:00 – 3:00 PM</div>
+      <div class="btt"><a href="https://maps.google.com/?cid=ChIJ69O8yfHrvzsRXWP4cmul_uw" target="_blank">Lunch at Hosa, Siolim <em class="arr">↗</em></a></div>
+      <span class="tag tc2">Café</span>
+      <p class="bd">End the trip with something memorable. Hosa is a 4.6 ⭐ south Indian restaurant in Siolim — Malabar-style cooking, neer dosa, coconut prawns, bone marrow hollandaise dosa, and fascinating cold drinks like Rasam Mary. Some call it the best meal they've had in India.</p>
+      <div class="bm">
+        <span class="bloc">📍 St Anthony's Church, Siolim · 12–4 PM, 7–11 PM · ⭐ 4.6</span>
+        <a class="mb" href="https://maps.google.com/?cid=ChIJ69O8yfHrvzsRXWP4cmul_uw" target="_blank">Google Maps ↗</a>
+      </div>
+      <div class="bn"><span class="ni">🌴</span>Try: Coconut Prawns, Kari Dosa with Bone Marrow Hollandaise, Rasam Mary, Millet Cake. Reserve in advance for lunch slots.</div>
+      <div class="aw">
+        <div class="al">Alternate farewell lunch</div>
+        <div class="acs">
+          <div class="ac">
+            <div class="acl"><div class="acn">Nama Waterfront</div><div class="acs2">Siolim · Riverside, tandoor, great cocktails · 1 PM–1 AM</div></div>
+            <div class="acr"><span class="acrt">⭐ 4.6</span><a class="acm" href="https://maps.google.com/?cid=ChIJUUTr_trrvzsRL2z4B_kYxH4" target="_blank">Maps ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bl">
+      <div class="bt">3:30 – 5:30 PM</div>
+      <div class="btt">Pack & Check Out</div>
+      <span class="tag ts">Stay</span>
+      <p class="bd">Head back to your stay. Pack bags carefully. Return room keys. Take a long last look at Mandrem from the doorstep.</p>
+    </div>
+
+    <div class="bl">
+      <div class="bt">Evening</div>
+      <div class="btt">Departure</div>
+      <span class="tag ts">Travel</span>
+      <p class="bd">Head to the airport or train station. Goa to airport is ~45 min from Mandrem depending on traffic. Build in buffer for the ride and the inevitable "can we stop for one last coconut".</p>
+      <div class="bn"><span class="ni">✈️</span>Goa Airport (GOI) is ~40–50 min from Mandrem. Leave by 5:30 PM for evening flights. Check traffic on Google Maps before leaving.</div>
+    </div>
+
+  </div>
+</div>
+
+</main>
+
+<!-- QUICK REFERENCE -->
+<section class="rs">
+  <div class="ri">
+    <div class="re">Quick Reference</div>
+    <h3 class="rtit">All your cafés</h3>
+    <div class="rg">
+      <a class="rc" href="https://maps.google.com/?cid=ChIJn2XsbvnpvzsRmLK-wQpPOxA" target="_blank"><div class="rn">Pisco By the Beach</div><div class="ra">Anjuna · Cliffside</div><div class="rtime">12:30 PM–12 AM</div><div class="rrat">⭐ 4.7</div><div class="rday">Day 19 · Arrival Dinner</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJnbHEycfrvzsR0tqz18--vfQ" target="_blank"><div class="rn">Cafe Adisha</div><div class="ra">Vagator</div><div class="rtime">9 AM–9 PM</div><div class="rrat">⭐ 5.0</div><div class="rday">Day 20 · Breakfast</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJJ5BdcwLrvzsRazDkEctRli4" target="_blank"><div class="rn">Elephant & Co.</div><div class="ra">Anjuna · Paddy fields</div><div class="rtime">12:30 PM–12:30 AM</div><div class="rrat">⭐ 4.7</div><div class="rday">Day 20 · Dinner</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJNcOZDlfpvzsR6EaZ9jnLcCs" target="_blank"><div class="rn">Cafe Osa</div><div class="ra">Morjim</div><div class="rtime">8 AM–11 PM</div><div class="rrat">⭐ 4.7</div><div class="rday">Day 21 · Breakfast</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJ83w7D1frvzsRPixvtHaAVxo" target="_blank"><div class="rn">Bloom & Brew</div><div class="ra">Assagao</div><div class="rtime">9 AM–9 PM</div><div class="rrat">⭐ 4.7</div><div class="rday">Day 21 · Afternoon</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJG0rHi4frvzsRJA7jueuKVPU" target="_blank"><div class="rn">Bawri</div><div class="ra">Assagao · Waterfront</div><div class="rtime">7–11:30 PM</div><div class="rrat">⭐ 4.3</div><div class="rday">Day 21 · Dinner</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJM-ozttPrvzsRX3ftgtr3S-8" target="_blank"><div class="rn">Neighbors</div><div class="ra">Assagao</div><div class="rtime">9 AM–8 PM</div><div class="rrat">⭐ 4.4</div><div class="rday">Day 22 · Breakfast</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJ_d4ecoHpvzsRjZf7399_wYk" target="_blank"><div class="rn">Burger Factory</div><div class="ra">Anjuna</div><div class="rtime">12:30–10:30 PM</div><div class="rrat">⭐ 4.3 · ⚠️ Closed Wed</div><div class="rday">Day 22 · Dinner</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJxz5UjzLvvzsRa1Ff3yCbzvw" target="_blank"><div class="rn">Prana Mandrem</div><div class="ra">Mandrem · Beachfront</div><div class="rtime">8 AM–10:30 PM</div><div class="rrat">⭐ 4.3</div><div class="rday">Day 23 · Dinner</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJxXM5hWTpvzsR7WWbQW0hhqg" target="_blank"><div class="rn">Nest Cafe 1966</div><div class="ra">Vagator · Rooftop</div><div class="rtime">9 AM–1 AM</div><div class="rrat">⭐ 5.0</div><div class="rday">Day 24 · Last Morning</div></a>
+      <a class="rc" href="https://maps.google.com/?cid=ChIJ69O8yfHrvzsRXWP4cmul_uw" target="_blank"><div class="rn">Hosa</div><div class="ra">Siolim · South Indian</div><div class="rtime">12–4 PM, 7–11 PM</div><div class="rrat">⭐ 4.6</div><div class="rday">Day 24 · Farewell Lunch</div></a>
+    </div>
+    <div class="rw">⚠️ <strong>Burger Factory</strong> is closed Wednesdays — placed Tuesday (Day 22). <strong>Sanctuary Bar</strong> is closed Tuesdays. <strong>PAZ Goa</strong> is closed Tuesdays. All others confirmed open on their planned days.</div>
+  </div>
+</section>
+
+<footer>
+  <strong>Goa, April 2025</strong>
+  Vishwajeet · Kimaya · Aditi · Tejashree &nbsp;·&nbsp; Have the best time 🌊
+</footer>
+
+<script>
+function showDay(id,btn){
+  document.querySelectorAll('.dp').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  document.querySelector('.ct').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function toggleTheme(){
+  const h=document.documentElement;
+  h.setAttribute('data-theme',h.getAttribute('data-theme')==='dark'?'light':'dark');
+}
+</script>
+</body>
+</html>
